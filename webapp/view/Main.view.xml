@@ -1,0 +1,10 @@
+<mvc:View controllerName="com.name.project2.project2.controller.Main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="Paragraph">
+        <content>
+        <Text id = "text1" text ="Final-year B.Tech Computer Science student specializing in SAP Materials Management (MM). I led the MM module in a multi-functional SAP implementation project, gaining hands-on experience in procurement cycles, inventory management, and cross-module integration with SD, FI, and PP. Passionate about simplifying SAP concepts through visual content and peer mentoring, I combine technical expertise with practical problem-solving. I am eager to apply my SAP MM skills in a professional environment and grow into a capable consultant.">
+              </Text>
+        </content>    
+        </Page>
+</mvc:View>
